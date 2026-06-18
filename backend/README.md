@@ -1,0 +1,1 @@
+This is a MERN project: a real-time chatting application
