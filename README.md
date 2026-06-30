@@ -1,4 +1,5 @@
 # Chat App
+## Link to application: https://chat-app-xve8.onrender.com/
 
 A full-stack real-time chat application built using the MERN stack with Socket.IO. Users can create accounts, securely log in, exchange real-time messages, upload profile pictures, and view online users.
 
@@ -40,8 +41,6 @@ A full-stack real-time chat application built using the MERN stack with Socket.I
 - bcryptjs
 - Cloudinary
 - Cookie Parser
----
-## Link to application: https://chat-app-xve8.onrender.com/
 ---
 
 ## Authentication
