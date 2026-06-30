@@ -41,7 +41,7 @@ A full-stack real-time chat application built using the MERN stack with Socket.I
 - Cloudinary
 - Cookie Parser
 ---
-## Link to application: 
+## Link to application: https://chat-app-xve8.onrender.com/
 ---
 
 ## Authentication
